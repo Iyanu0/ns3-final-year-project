@@ -1,0 +1,27 @@
+# ns-3 build artifacts
+build/
+cmake-cache/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+.lock-waf*
+.waf-*
+*.pyc
+__pycache__/
+
+# ns-3 generated output
+flow-monitor-results.xml
+network-animation.xml
+*.csv
+packet_features.csv
+flow_features.csv
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+debug_log.txt
